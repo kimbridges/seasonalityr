@@ -1,0 +1,30 @@
+Package: seasonalityr
+Title: Climate Seasonality as Cue Regimes for Biological Synchronization
+Version: 0.0.0.9000
+Authors@R: c(
+    person("K. W.", "Bridges", , "kim.bridges@gmail.com", role = c("aut", "cre")),
+    person("Claude", "(Anthropic)", role = "aut")
+  )
+Description: Tools to derive a climate-viewed seasonality from monthly
+    temperature and rainfall: per-site indices, a daylength (photoperiod)
+    channel, a water-balance-gated cue-regime classifier (temperature-,
+    rainfall-, daylength-cued, reactive-rain, cue-poor), and regional
+    regime maps from WorldClim. A companion to the 'seasonality' document.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Language: en
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    dplyr,
+    geodata,
+    ggplot2,
+    ggrepel,
+    purrr,
+    stats,
+    terra,
+    tibble
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
